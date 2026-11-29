@@ -11,9 +11,11 @@
 #### JavaScript
 #### HTML5
 #### CSS3
+#### WordPress
 #### Sass
 #### Vite
 #### Git
+
 
 ---
 
